@@ -24,6 +24,9 @@ Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
 ## 📌 How to Run
 pip install -r requirements.txt
+
 python src/train_model.py
+
 python src/visualize.py
+
 python app.py
