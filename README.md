@@ -17,7 +17,7 @@ Columns:
 year, month, interest_rate, unemployment_rate, index_price
 
 ## 📌 Model Formula
-Y = b0 + b2*interest_rate + b3*unemployment_rate
+Y = b0 + b1*interest_rate + b2*unemployment_rate
 
 ## 📌 Tools Used
 Python, Pandas, Scikit-learn, Matplotlib, Seaborn
@@ -26,3 +26,4 @@ Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 pip install -r requirements.txt
 python src/train_model.py
 python src/visualize.py
+python app.py
